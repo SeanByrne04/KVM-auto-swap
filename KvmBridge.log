@@ -1,0 +1,843 @@
+2026-11-26 00:38:41.525  Pause/Break hotkey registered.
+2026-11-26 00:38:42.659  Connected to ESP on COM8 (found in 1117 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 00:38:42.958  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 00:39:05.522  >> sent switch #1 (Pause key) on COM8
+2026-11-26 00:39:05.522  << ESP: OK SWITCH 1 src=serial t=22906   (round trip 3 ms)
+2026-11-26 00:39:10.607  >> sent switch #2 (Pause key) on COM8
+2026-11-26 00:39:10.609  << ESP: OK SWITCH 2 src=serial t=27992   (round trip 3 ms)
+2026-11-26 00:39:15.009  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 00:39:20.246  No KVM Bridge ESP found.
+2026-11-26 00:39:20.246      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:39:20.252      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:39:27.266  Connected to ESP on COM8 (found in 1029 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 00:39:27.548  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 00:39:28.682  >> sent switch #3 (Pause key) on COM8
+2026-11-26 00:39:28.688  << ESP: OK SWITCH 1 src=serial t=1465   (round trip 3 ms)
+2026-11-26 00:39:30.542  >> sent switch #4 (Pause key) on COM8
+2026-11-26 00:39:30.548  << ESP: OK SWITCH 2 src=serial t=3322   (round trip 5 ms)
+2026-11-26 00:39:31.408  >> sent switch #5 (Pause key) on COM8
+2026-11-26 00:39:31.428  << ESP: OK SWITCH 3 src=serial t=4201   (round trip 5 ms)
+2026-11-26 00:40:04.618  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 00:40:09.815  No KVM Bridge ESP found.
+2026-11-26 00:40:09.815      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:40:09.815      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:56:21.854  Connected to ESP on COM8 (found in 1625 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 00:56:22.146  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 00:56:25.800  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 00:56:30.953  No KVM Bridge ESP found.
+2026-11-26 00:56:30.953      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:56:30.953      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:57:01.887  No KVM Bridge ESP found.
+2026-11-26 00:57:01.887      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:57:01.887      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:57:07.037  No KVM Bridge ESP found.
+2026-11-26 00:57:07.044      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:57:07.044      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:57:16.596  No KVM Bridge ESP found.
+2026-11-26 00:57:16.596      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:57:16.596      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 00:57:21.729  No KVM Bridge ESP found.
+2026-11-26 00:57:21.729      COM4: opened, but no reply (even after a reset)
+2026-11-26 00:57:21.729      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 01:54:01.778  No KVM Bridge ESP found.
+2026-11-26 01:54:01.781      COM4: opened, but no reply (even after a reset)
+2026-11-26 01:54:01.781      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:11:04.509  No KVM Bridge ESP found.
+2026-11-26 03:11:04.510      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:11:04.510      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:11:09.656  No KVM Bridge ESP found.
+2026-11-26 03:11:09.657      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:11:09.658      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:13:02.913  No KVM Bridge ESP found.
+2026-11-26 03:13:02.913      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:13:02.914      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:32:09.634  No KVM Bridge ESP found.
+2026-11-26 03:32:09.635      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:32:09.635      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:32:23.212  No KVM Bridge ESP found.
+2026-11-26 03:32:23.213      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:32:23.213      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:32:58.557  No KVM Bridge ESP found.
+2026-11-26 03:32:58.558      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:32:58.558      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:33:03.689  No KVM Bridge ESP found.
+2026-11-26 03:33:03.690      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:33:03.690      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:33:13.014  Connected to ESP on COM8 (found in 1813 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 03:33:13.314  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 03:33:39.111  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 03:33:44.320  No KVM Bridge ESP found.
+2026-11-26 03:33:44.320      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:33:44.321      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:34:07.271  No KVM Bridge ESP found.
+2026-11-26 03:34:07.271      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:34:07.272      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:34:08.313  Connected to ESP on COM8 (found in 1037 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 03:34:08.613  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 03:34:18.678  >> sent switch #6 (Pause key) on COM8
+2026-11-26 03:34:18.681  << ESP: OK SWITCH 1 src=serial t=10406   (round trip 3 ms)
+2026-11-26 03:34:21.656  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 03:34:26.856  No KVM Bridge ESP found.
+2026-11-26 03:34:26.858      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:34:26.859      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:34:27.913  Connected to ESP on COM8 (found in 1042 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 03:34:28.212  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 03:34:55.942  >> sent switch #7 (Pause key) on COM8
+2026-11-26 03:34:55.946  << ESP: OK SWITCH 1 src=serial t=28072   (round trip 3 ms)
+2026-11-26 03:34:58.897  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 03:35:04.114  No KVM Bridge ESP found.
+2026-11-26 03:35:04.114      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:35:04.115      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:35:05.174  Connected to ESP on COM8 (found in 1048 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 03:35:05.471  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 03:36:41.950  >> sent switch #8 (Pause key) on COM8
+2026-11-26 03:36:41.953  << ESP: OK SWITCH 1 src=serial t=96822   (round trip 3 ms)
+2026-11-26 03:36:44.913  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 03:36:50.108  No KVM Bridge ESP found.
+2026-11-26 03:36:50.109      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:36:50.110      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 03:36:51.151  Connected to ESP on COM8 (found in 1037 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 03:36:51.451  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 03:37:32.596  >> sent switch #9 (Pause key) on COM8
+2026-11-26 03:37:32.603  << ESP: OK SWITCH 1 src=serial t=41490   (round trip 3 ms)
+2026-11-26 03:37:35.561  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 03:37:40.755  No KVM Bridge ESP found.
+2026-11-26 03:37:40.755      COM4: opened, but no reply (even after a reset)
+2026-11-26 03:37:40.755      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 11:42:19.282  No KVM Bridge ESP found.
+2026-11-26 11:42:19.282      COM4: opened, but no reply (even after a reset)
+2026-11-26 11:42:19.282      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 12:48:50.815  Connected to ESP on COM8 (found in 1065 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 12:48:51.087  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 12:48:56.497  >> sent switch #10 (Pause key) on COM8
+2026-11-26 12:48:56.503  << ESP: OK SWITCH 1 src=serial t=5757   (round trip 4 ms)
+2026-11-26 12:48:59.986  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 12:49:05.204  No KVM Bridge ESP found.
+2026-11-26 12:49:05.204      COM4: opened, but no reply (even after a reset)
+2026-11-26 12:49:05.204      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 12:49:06.286  Connected to ESP on COM8 (found in 1063 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 12:49:06.570  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 12:49:09.084  >> sent switch #11 (Pause key) on COM8
+2026-11-26 12:49:09.087  << ESP: OK SWITCH 1 src=serial t=2851   (round trip 3 ms)
+2026-11-26 12:49:13.206  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 12:49:18.397  No KVM Bridge ESP found.
+2026-11-26 12:49:18.397      COM4: opened, but no reply (even after a reset)
+2026-11-26 12:49:18.397      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 14:25:11.190  Connected to ESP on COM8 (found in 1151 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 14:25:11.490  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 14:29:50.963  >> sent switch #12 (Pause key) on COM8
+2026-11-26 14:29:50.974  << ESP: OK SWITCH 1 src=serial t=279816   (round trip 8 ms)
+2026-11-26 14:29:53.919  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 14:29:59.120  No KVM Bridge ESP found.
+2026-11-26 14:29:59.120      COM4: opened, but no reply (even after a reset)
+2026-11-26 14:29:59.123      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 14:31:55.015  Connected to ESP on COM8 (found in 1167 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 14:31:55.313  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 14:31:56.838  >> sent switch #13 (Pause key) on COM8
+2026-11-26 14:31:56.842  << ESP: OK SWITCH 1 src=serial t=1866   (round trip 3 ms)
+2026-11-26 14:31:59.810  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 14:32:04.962  No KVM Bridge ESP found.
+2026-11-26 14:32:04.962      COM4: opened, but no reply (even after a reset)
+2026-11-26 14:32:04.963      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 14:32:46.292  Connected to ESP on COM8 (found in 1761 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-26 14:32:46.604  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-26 14:32:53.533  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-26 14:32:58.729  No KVM Bridge ESP found.
+2026-11-26 14:32:58.729      COM4: opened, but no reply (even after a reset)
+2026-11-26 14:32:58.732      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-26 14:33:03.866  No KVM Bridge ESP found.
+2026-11-26 14:33:03.867      COM4: opened, but no reply (even after a reset)
+2026-11-26 14:33:03.867      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 01:55:57.212  Connected to ESP on COM8 (found in 1066 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-27 01:55:57.501  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-27 12:14:50.749  Pause/Break hotkey registered.
+2026-11-27 12:14:55.973  No KVM Bridge ESP found.
+2026-11-27 12:14:55.973      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:14:55.973      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 12:14:55.973      COM8: error: InvalidOperationException - The port is closed.
+2026-11-27 12:15:01.110  No KVM Bridge ESP found.
+2026-11-27 12:15:01.110      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:15:01.110      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 12:15:05.650  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-27 12:15:06.945  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-27 12:15:07.426  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-27 12:15:07.635  No KVM Bridge ESP found.
+2026-11-27 12:15:07.635      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:15:07.635      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 12:15:08.682  Connected to ESP on COM8 (found in 1033 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-27 12:15:08.682  >> sent switch #1 (Pause key, queued) on COM8
+2026-11-27 12:15:08.697  >> sent switch #2 (Pause key) on COM8
+2026-11-27 12:15:08.977  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-27 12:15:08.980  << ESP: OK SWITCH 1 src=serial t=337   (round trip 283 ms)
+2026-11-27 12:15:12.047  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-27 12:15:15.647  No KVM Bridge ESP found.
+2026-11-27 12:15:15.647      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:15:15.647      COM3: ACCESS DENIED - port is open in another program (PlatformIO serial monitor? Arduino IDE?)
+2026-11-27 12:16:20.976  No KVM Bridge ESP found.
+2026-11-27 12:16:20.985      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:16:20.985      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 12:16:26.114  No KVM Bridge ESP found.
+2026-11-27 12:16:26.114      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:16:26.114      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 12:25:15.273  No KVM Bridge ESP found.
+2026-11-27 12:25:15.273      COM4: opened, but no reply (even after a reset)
+2026-11-27 12:25:15.273      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 16:13:34.244  No KVM Bridge ESP found.
+2026-11-27 16:13:34.244      COM4: opened, but no reply (even after a reset)
+2026-11-27 16:13:34.244      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-27 16:13:35.303  Connected to ESP on COM8 (found in 1054 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-27 16:13:35.603  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-28 13:37:59.934  Pause/Break hotkey registered.
+2026-11-28 13:38:05.165  No KVM Bridge ESP found.
+2026-11-28 13:38:05.167      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:38:05.174      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 13:39:21.089  No KVM Bridge ESP found.
+2026-11-28 13:39:21.091      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:39:21.093      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 13:45:23.670  No KVM Bridge ESP found.
+2026-11-28 13:45:23.674      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:45:23.675      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 13:48:41.859  No KVM Bridge ESP found.
+2026-11-28 13:48:41.859      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:48:41.859      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 13:48:47.001  No KVM Bridge ESP found.
+2026-11-28 13:48:47.001      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:48:47.001      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 13:50:31.882  No KVM Bridge ESP found.
+2026-11-28 13:50:31.882      COM4: opened, but no reply (even after a reset)
+2026-11-28 13:50:31.882      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 14:38:24.138  No KVM Bridge ESP found.
+2026-11-28 14:38:24.138      COM4: opened, but no reply (even after a reset)
+2026-11-28 14:38:24.138      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-28 14:39:07.783  No KVM Bridge ESP found.
+2026-11-28 14:39:07.783      COM4: opened, but no reply (even after a reset)
+2026-11-28 14:39:07.790      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 13:56:45.970  No KVM Bridge ESP found.
+2026-11-29 13:56:45.970      COM4: opened, but no reply (even after a reset)
+2026-11-29 13:56:45.974      COM3: still opening (probably a Bluetooth port) - skipped
+2026-11-29 14:47:41.091  No KVM Bridge ESP found.
+2026-11-29 14:47:41.093      COM4: opened, but no reply (even after a reset)
+2026-11-29 14:47:41.093      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 14:48:10.620  No KVM Bridge ESP found.
+2026-11-29 14:48:10.620      COM4: opened, but no reply (even after a reset)
+2026-11-29 14:48:10.621      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 15:00:58.199  No KVM Bridge ESP found.
+2026-11-29 15:00:58.199      COM4: opened, but no reply (even after a reset)
+2026-11-29 15:00:58.199      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 15:03:12.894  No KVM Bridge ESP found.
+2026-11-29 15:03:14.425      COM4: opened, but no reply (even after a reset)
+2026-11-29 15:03:14.426      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 15:04:27.300  No KVM Bridge ESP found.
+2026-11-29 15:04:27.300      COM4: opened, but no reply (even after a reset)
+2026-11-29 15:04:27.300      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 16:21:38.408  No KVM Bridge ESP found.
+2026-11-29 16:21:38.410      COM4: opened, but no reply (even after a reset)
+2026-11-29 16:21:38.412      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 16:21:43.571  No KVM Bridge ESP found.
+2026-11-29 16:21:43.571      COM4: opened, but no reply (even after a reset)
+2026-11-29 16:21:43.574      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:02:31.306  Pause/Break hotkey registered.
+2026-11-29 23:02:36.547  No KVM Bridge ESP found.
+2026-11-29 23:02:36.549      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:02:36.553      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:03:05.440  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-29 23:03:06.125  No KVM Bridge ESP found.
+2026-11-29 23:03:06.126      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:03:06.126      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:03:07.181  Connected to ESP on COM8 (found in 1048 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-29 23:03:07.181  >> sent switch #1 (Pause key, queued) on COM8
+2026-11-29 23:03:07.480  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-29 23:03:07.480  << ESP: OK SWITCH 1 src=serial t=337   (round trip 299 ms)
+2026-11-29 23:03:10.564  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-29 23:03:14.190  No KVM Bridge ESP found.
+2026-11-29 23:03:14.190      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:03:14.190      COM3: ACCESS DENIED - port is open in another program (PlatformIO serial monitor? Arduino IDE?)
+2026-11-29 23:03:26.668  No KVM Bridge ESP found.
+2026-11-29 23:03:26.668      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:03:26.668      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:03:27.715  Connected to ESP on COM8 (found in 1038 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-29 23:03:28.004  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-29 23:03:29.712  >> sent switch #2 (Pause key) on COM8
+2026-11-29 23:03:29.728  << ESP: OK SWITCH 1 src=serial t=2055   (round trip 3 ms)
+2026-11-29 23:03:33.152  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-29 23:03:38.303  No KVM Bridge ESP found.
+2026-11-29 23:03:38.303      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:03:38.305      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:04:00.336  No KVM Bridge ESP found.
+2026-11-29 23:04:00.336      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:04:00.342      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:18:14.777  No KVM Bridge ESP found.
+2026-11-29 23:18:14.779      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:18:14.779      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:19:49.841  No KVM Bridge ESP found.
+2026-11-29 23:19:49.841      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:19:49.841      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:19:56.631  No KVM Bridge ESP found.
+2026-11-29 23:19:56.631      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:19:56.631      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:20:27.727  No KVM Bridge ESP found.
+2026-11-29 23:20:27.729      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:20:27.729      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:47:26.769  No KVM Bridge ESP found.
+2026-11-29 23:47:26.769      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:47:26.769      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:49:47.255  No KVM Bridge ESP found.
+2026-11-29 23:49:47.255      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:49:47.257      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-29 23:50:07.038  No KVM Bridge ESP found.
+2026-11-29 23:50:07.038      COM4: opened, but no reply (even after a reset)
+2026-11-29 23:50:07.038      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 08:55:23.103  Pause/Break hotkey registered.
+2026-11-30 08:55:28.303  No KVM Bridge ESP found.
+2026-11-30 08:55:28.303      COM4: opened, but no reply (even after a reset)
+2026-11-30 08:55:28.318      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 08:56:57.470  No KVM Bridge ESP found.
+2026-11-30 08:56:57.470      COM4: opened, but no reply (even after a reset)
+2026-11-30 08:56:57.470      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 08:59:47.674  No KVM Bridge ESP found.
+2026-11-30 08:59:47.674      COM4: opened, but no reply (even after a reset)
+2026-11-30 08:59:47.674      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 09:04:18.593  No KVM Bridge ESP found.
+2026-11-30 09:04:18.593      COM4: opened, but no reply (even after a reset)
+2026-11-30 09:04:18.595      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 09:04:23.720  No KVM Bridge ESP found.
+2026-11-30 09:04:23.727      COM4: opened, but no reply (even after a reset)
+2026-11-30 09:04:23.727      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 09:36:59.418  No KVM Bridge ESP found.
+2026-11-30 09:36:59.432      COM4: opened, but no reply (even after a reset)
+2026-11-30 09:36:59.434      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 09:53:50.906  No KVM Bridge ESP found.
+2026-11-30 09:53:50.909      COM4: opened, but no reply (even after a reset)
+2026-11-30 09:53:50.912      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 09:53:56.038  No KVM Bridge ESP found.
+2026-11-30 09:53:56.038      COM4: opened, but no reply (even after a reset)
+2026-11-30 09:53:56.038      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 10:24:06.331  No KVM Bridge ESP found.
+2026-11-30 10:24:06.332      COM4: opened, but no reply (even after a reset)
+2026-11-30 10:24:06.333      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 10:24:12.676  No KVM Bridge ESP found.
+2026-11-30 10:24:12.676      COM4: opened, but no reply (even after a reset)
+2026-11-30 10:24:12.678      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 10:26:54.416  No KVM Bridge ESP found.
+2026-11-30 10:26:54.417      COM4: opened, but no reply (even after a reset)
+2026-11-30 10:26:54.417      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 10:54:03.571  No KVM Bridge ESP found.
+2026-11-30 10:54:03.571      COM4: opened, but no reply (even after a reset)
+2026-11-30 10:54:03.571      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 11:22:44.102  No KVM Bridge ESP found.
+2026-11-30 11:22:44.102      COM4: opened, but no reply (even after a reset)
+2026-11-30 11:22:44.102      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:20:48.943  No KVM Bridge ESP found.
+2026-11-30 12:20:48.947      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:20:48.947      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:20:54.076  No KVM Bridge ESP found.
+2026-11-30 12:20:54.076      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:20:54.076      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:21:03.524  No KVM Bridge ESP found.
+2026-11-30 12:21:03.524      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:21:03.525      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:26:10.742  No KVM Bridge ESP found.
+2026-11-30 12:26:10.742      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:26:10.742      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:26:53.919  No KVM Bridge ESP found.
+2026-11-30 12:26:53.919      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:26:53.919      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:26:59.062  No KVM Bridge ESP found.
+2026-11-30 12:26:59.062      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:26:59.062      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:27:01.109  Connected to ESP on COM8 (found in 2029 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-30 12:27:01.400  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-30 12:27:33.405  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-30 12:27:38.612  No KVM Bridge ESP found.
+2026-11-30 12:27:38.612      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:27:38.612      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:27:48.612  No KVM Bridge ESP found.
+2026-11-30 12:27:48.612      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:27:48.612      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:27:57.244  No KVM Bridge ESP found.
+2026-11-30 12:27:57.250      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:27:57.253      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:28:02.413  No KVM Bridge ESP found.
+2026-11-30 12:28:02.415      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:28:02.415      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:28:05.063  Connected to ESP on COM8 (found in 1091 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-30 12:28:05.362  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-30 12:28:07.375  >> sent switch #1 (Pause key) on COM8
+2026-11-30 12:28:07.379  << ESP: OK SWITCH 1 src=serial t=2354   (round trip 3 ms)
+2026-11-30 12:28:10.461  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-30 12:28:15.596  No KVM Bridge ESP found.
+2026-11-30 12:28:15.596      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:28:15.596      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:28:35.477  Connected to ESP on COM8 (found in 1187 ms; ok - ESP wasn't responding, so it was reset first).
+2026-11-30 12:28:35.779  << ESP: KVMBRIDGE v1 count=0 uptime=337
+2026-11-30 12:29:04.108  ESP disconnected from COM8 (KVM switched to the other PC?)
+2026-11-30 12:29:09.326  No KVM Bridge ESP found.
+2026-11-30 12:29:09.326      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:29:09.326      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:29:14.481  No KVM Bridge ESP found.
+2026-11-30 12:29:14.481      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:29:14.481      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:30:13.023  No KVM Bridge ESP found.
+2026-11-30 12:30:13.024      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:30:13.029      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:30:23.650  No KVM Bridge ESP found.
+2026-11-30 12:30:23.650      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:30:23.652      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:30:28.780  No KVM Bridge ESP found.
+2026-11-30 12:30:28.780      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:30:28.780      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:33:42.450  No KVM Bridge ESP found.
+2026-11-30 12:33:42.450      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:33:42.457      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:33:54.126  No KVM Bridge ESP found.
+2026-11-30 12:33:54.126      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:33:54.126      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:33:59.256  No KVM Bridge ESP found.
+2026-11-30 12:33:59.260      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:33:59.260      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:34:05.240  No KVM Bridge ESP found.
+2026-11-30 12:34:05.240      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:34:05.252      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:34:10.396  No KVM Bridge ESP found.
+2026-11-30 12:34:10.396      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:34:10.399      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:34:32.665  No KVM Bridge ESP found.
+2026-11-30 12:34:32.665      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:34:32.665      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:40:20.592  No KVM Bridge ESP found.
+2026-11-30 12:40:20.596      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:40:20.598      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:40:25.728  No KVM Bridge ESP found.
+2026-11-30 12:40:25.728      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:40:25.733      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:40:30.862  No KVM Bridge ESP found.
+2026-11-30 12:40:30.863      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:40:30.863      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:40:36.020  No KVM Bridge ESP found.
+2026-11-30 12:40:36.020      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:40:36.020      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:06.101  No KVM Bridge ESP found.
+2026-11-30 12:41:06.101      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:06.102      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:11.218  No KVM Bridge ESP found.
+2026-11-30 12:41:11.218      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:11.218      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:22.653  No KVM Bridge ESP found.
+2026-11-30 12:41:22.653      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:22.653      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:27.780  No KVM Bridge ESP found.
+2026-11-30 12:41:27.788      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:27.788      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:51.583  No KVM Bridge ESP found.
+2026-11-30 12:41:51.583      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:51.583      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:41:56.733  No KVM Bridge ESP found.
+2026-11-30 12:41:56.733      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:41:56.735      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:42:26.900  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:42:27.667  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:42:28.258  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:42:28.800  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:42:31.710  No KVM Bridge ESP found.
+2026-11-30 12:42:31.710      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:42:31.710      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:42:36.844  No KVM Bridge ESP found.
+2026-11-30 12:42:36.844      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:42:36.844      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:42:41.979  No KVM Bridge ESP found.
+2026-11-30 12:42:41.979      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:42:41.979      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:43:32.349  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:32.670  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:32.863  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:33.014  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:33.166  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:33.319  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:33.647  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:33.956  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:34.229  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:34.453  No KVM Bridge ESP found.
+2026-11-30 12:43:34.453      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:43:34.453      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:43:34.536  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:34.696  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:34.823  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:35.037  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:35.365  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:35.493  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:35.766  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:35.895  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 12:43:39.588  No KVM Bridge ESP found.
+2026-11-30 12:43:39.588      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:43:39.588      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:43:44.724  No KVM Bridge ESP found.
+2026-11-30 12:43:44.724      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:43:44.724      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:44:10.711  No KVM Bridge ESP found.
+2026-11-30 12:44:10.711      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:44:10.713      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:44:27.515  No KVM Bridge ESP found.
+2026-11-30 12:44:27.525      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:44:27.525      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 12:44:32.692  No KVM Bridge ESP found.
+2026-11-30 12:44:32.692      COM4: opened, but no reply (even after a reset)
+2026-11-30 12:44:32.692      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 13:02:33.685  No KVM Bridge ESP found.
+2026-11-30 13:02:33.685      COM4: opened, but no reply (even after a reset)
+2026-11-30 13:02:33.685      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 13:02:38.824  No KVM Bridge ESP found.
+2026-11-30 13:02:38.824      COM4: opened, but no reply (even after a reset)
+2026-11-30 13:02:38.824      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 13:03:00.452  Pause key pressed while reconnecting - queued, will send as soon as the ESP is found.
+2026-11-30 13:03:05.657  No KVM Bridge ESP found.
+2026-11-30 13:03:05.657      COM4: opened, but no reply (even after a reset)
+2026-11-30 13:03:05.659      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 13:03:11.656  No KVM Bridge ESP found.
+2026-11-30 13:03:11.656      COM4: opened, but no reply (even after a reset)
+2026-11-30 13:03:11.656      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 13:03:16.796  No KVM Bridge ESP found.
+2026-11-30 13:03:16.796      COM4: opened, but no reply (even after a reset)
+2026-11-30 13:03:16.796      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:13:15.471  No KVM Bridge ESP found.
+2026-11-30 14:13:15.473      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:13:15.479      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:16:39.327  No KVM Bridge ESP found.
+2026-11-30 14:16:39.327      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:16:39.329      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:16:49.251  No KVM Bridge ESP found.
+2026-11-30 14:16:49.251      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:16:49.251      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:16:54.390  No KVM Bridge ESP found.
+2026-11-30 14:16:54.392      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:16:54.392      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:26:18.813  No KVM Bridge ESP found.
+2026-11-30 14:26:18.815      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:26:18.815      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:43:47.465  No KVM Bridge ESP found.
+2026-11-30 14:43:47.465      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:43:47.465      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:52:00.275  No KVM Bridge ESP found.
+2026-11-30 14:52:00.276      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:52:00.276      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:52:05.406  No KVM Bridge ESP found.
+2026-11-30 14:52:05.406      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:52:05.407      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:56:36.693  No KVM Bridge ESP found.
+2026-11-30 14:56:36.693      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:56:36.693      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:56:41.816  No KVM Bridge ESP found.
+2026-11-30 14:56:41.826      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:56:41.826      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:56:49.932  No KVM Bridge ESP found.
+2026-11-30 14:56:49.932      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:56:49.932      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 14:56:55.060  No KVM Bridge ESP found.
+2026-11-30 14:56:55.060      COM4: opened, but no reply (even after a reset)
+2026-11-30 14:56:55.060      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:03:02.712  No KVM Bridge ESP found.
+2026-11-30 15:03:02.712      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:03:02.712      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:03:07.856  No KVM Bridge ESP found.
+2026-11-30 15:03:07.856      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:03:07.857      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:14:14.909  No KVM Bridge ESP found.
+2026-11-30 15:14:14.909      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:14:14.909      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:14:20.034  No KVM Bridge ESP found.
+2026-11-30 15:14:20.034      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:14:20.038      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:20:38.001  No KVM Bridge ESP found.
+2026-11-30 15:20:38.001      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:20:38.001      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:20:43.161  No KVM Bridge ESP found.
+2026-11-30 15:20:43.168      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:20:43.169      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:20:50.039  No KVM Bridge ESP found.
+2026-11-30 15:20:50.039      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:20:50.039      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:20:55.167  No KVM Bridge ESP found.
+2026-11-30 15:20:55.167      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:20:55.167      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:23:12.921  No KVM Bridge ESP found.
+2026-11-30 15:23:12.921      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:23:12.922      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:23:18.069  No KVM Bridge ESP found.
+2026-11-30 15:23:18.069      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:23:18.070      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:56:46.656  No KVM Bridge ESP found.
+2026-11-30 15:56:46.672      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:56:46.673      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:56:51.794  No KVM Bridge ESP found.
+2026-11-30 15:56:51.794      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:56:51.794      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:59:17.012  No KVM Bridge ESP found.
+2026-11-30 15:59:17.013      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:59:17.013      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 15:59:22.145  No KVM Bridge ESP found.
+2026-11-30 15:59:22.146      COM4: opened, but no reply (even after a reset)
+2026-11-30 15:59:22.146      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:05:17.590  No KVM Bridge ESP found.
+2026-11-30 16:05:17.591      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:05:17.591      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:08:38.857  No KVM Bridge ESP found.
+2026-11-30 16:08:38.859      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:08:38.859      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:08:44.025  No KVM Bridge ESP found.
+2026-11-30 16:08:44.026      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:08:44.026      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:09:53.332  No KVM Bridge ESP found.
+2026-11-30 16:09:53.332      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:09:53.332      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:09:58.503  No KVM Bridge ESP found.
+2026-11-30 16:09:58.503      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:09:58.503      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:22:14.074  No KVM Bridge ESP found.
+2026-11-30 16:22:14.078      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:22:14.081      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 16:22:19.220  No KVM Bridge ESP found.
+2026-11-30 16:22:19.221      COM4: opened, but no reply (even after a reset)
+2026-11-30 16:22:19.222      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 17:06:01.075  No KVM Bridge ESP found.
+2026-11-30 17:06:01.075      COM4: opened, but no reply (even after a reset)
+2026-11-30 17:06:01.075      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 17:06:06.205  No KVM Bridge ESP found.
+2026-11-30 17:06:06.205      COM4: opened, but no reply (even after a reset)
+2026-11-30 17:06:06.205      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 21:21:32.770  No KVM Bridge ESP found.
+2026-11-30 21:21:32.770      COM4: opened, but no reply (even after a reset)
+2026-11-30 21:21:32.771      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 21:21:37.891  No KVM Bridge ESP found.
+2026-11-30 21:21:37.891      COM4: opened, but no reply (even after a reset)
+2026-11-30 21:21:37.891      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 21:22:28.589  No KVM Bridge ESP found.
+2026-11-30 21:22:28.589      COM4: opened, but no reply (even after a reset)
+2026-11-30 21:22:28.589      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 22:38:44.364  No KVM Bridge ESP found.
+2026-11-30 22:38:44.365      COM4: opened, but no reply (even after a reset)
+2026-11-30 22:38:44.365      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 22:38:49.494  No KVM Bridge ESP found.
+2026-11-30 22:38:49.497      COM4: opened, but no reply (even after a reset)
+2026-11-30 22:38:49.497      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 22:38:54.639  No KVM Bridge ESP found.
+2026-11-30 22:38:54.642      COM4: opened, but no reply (even after a reset)
+2026-11-30 22:38:54.642      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 23:02:51.095  No KVM Bridge ESP found.
+2026-11-30 23:02:51.095      COM4: opened, but no reply (even after a reset)
+2026-11-30 23:02:51.095      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-11-30 23:02:56.226  No KVM Bridge ESP found.
+2026-11-30 23:02:56.227      COM4: opened, but no reply (even after a reset)
+2026-11-30 23:02:56.227      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-01 23:21:49.644  Pause/Break hotkey registered.
+2026-12-01 23:21:54.897  No KVM Bridge ESP found.
+2026-12-01 23:21:54.897      COM4: opened, but no reply (even after a reset)
+2026-12-01 23:21:54.898      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-01 23:22:01.729  No KVM Bridge ESP found.
+2026-12-01 23:22:01.729      COM4: opened, but no reply (even after a reset)
+2026-12-01 23:22:01.729      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-01 23:22:06.864  No KVM Bridge ESP found.
+2026-12-01 23:22:06.865      COM4: opened, but no reply (even after a reset)
+2026-12-01 23:22:06.865      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-01 23:22:36.549  No KVM Bridge ESP found.
+2026-12-01 23:22:36.550      COM4: opened, but no reply (even after a reset)
+2026-12-01 23:22:36.550      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-01 23:22:49.763  No KVM Bridge ESP found.
+2026-12-01 23:22:49.764      COM4: opened, but no reply (even after a reset)
+2026-12-01 23:22:49.764      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 00:40:59.119  No KVM Bridge ESP found.
+2026-12-02 00:40:59.120      COM4: opened, but no reply (even after a reset)
+2026-12-02 00:40:59.120      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 00:56:58.548  No KVM Bridge ESP found.
+2026-12-02 00:56:58.549      COM4: opened, but no reply (even after a reset)
+2026-12-02 00:56:58.549      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 09:17:58.134  Pause/Break hotkey registered.
+2026-12-02 09:18:03.377  No KVM Bridge ESP found.
+2026-12-02 09:18:03.379      COM4: opened, but no reply (even after a reset)
+2026-12-02 09:18:03.385      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 09:19:24.998  No KVM Bridge ESP found.
+2026-12-02 09:19:25.000      COM4: opened, but no reply (even after a reset)
+2026-12-02 09:19:25.000      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 09:19:56.510  No KVM Bridge ESP found.
+2026-12-02 09:19:56.514      COM4: opened, but no reply (even after a reset)
+2026-12-02 09:19:56.514      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 09:20:01.752  No KVM Bridge ESP found.
+2026-12-02 09:20:01.752      COM4: opened, but no reply (even after a reset)
+2026-12-02 09:20:01.754      COM3: error: IOException - The semaphore timeout period has expired.
+
+2026-12-02 09:20:31.105  No KVM Bridge ESP found.
+2026-12-02 09:20:31.105      COM4: opened, but no reply (even after a reset)
+2026-12-02 09:20:31.106      COM3: error: IOException - The semaphore timeout period has expired.
+

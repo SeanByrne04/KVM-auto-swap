@@ -1,0 +1,24 @@
+# ---------- PC app (KvmBridge) ----------
+# Build output - attach KvmBridge.exe to a GitHub Release instead of committing it
+*.exe
+*.pdb
+# Runtime log (local COM ports / timings)
+*.log
+
+# ---------- PlatformIO firmware ----------
+.pio/
+.vscode/*
+!.vscode/extensions.json
+
+# ---------- Editors / OS ----------
+.vs/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- Video project files (too big for git - link the YouTube video instead) ----------
+*.mov
+*.MOV
+*.mp4
